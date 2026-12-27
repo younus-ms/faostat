@@ -1,4 +1,7 @@
 # فاوستات — مصر والغذاء والزراعة
+
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
 # FAOSTAT — Egypt, food and farming
 
 **ملف واحد يعمل بدون إنترنت · One offline file · 105 تحليلاً مرقّماً · 39 مؤشراً · 10 دول**
