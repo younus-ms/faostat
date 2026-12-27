@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** هل يكفي إنتاج القمح؟ وأين ذهبت المساحة المزروعة؟
+**Questions it answers:** Does wheat output keep up, and where did the harvested area go?
+
 # FAOSTAT — Egypt, food and farming
 
 **ملف واحد يعمل بدون إنترنت · One offline file · 105 تحليلاً مرقّماً · 39 مؤشراً · 10 دول**
