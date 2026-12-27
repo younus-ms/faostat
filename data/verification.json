@@ -1,0 +1,755 @@
+{
+ "checked": 65,
+ "passed": 65,
+ "failed": 0,
+ "results": [
+  {
+   "analysis": 1,
+   "title": "Wheat production from 1961 to the latest year",
+   "ok": true,
+   "expect": [
+    "9,400,000",
+    "1,435,926"
+   ],
+   "missing": [],
+   "note": "QCL item 15 Production, Egypt 2024 and 1961"
+  },
+  {
+   "analysis": 1,
+   "title": "Wheat production from 1961 to the latest year",
+   "ok": true,
+   "expect": [
+    "3.03%"
+   ],
+   "missing": [],
+   "note": "CAGR 1961->2024"
+  },
+  {
+   "analysis": 2,
+   "title": "Where the increase came from",
+   "ok": true,
+   "expect": [
+    "+1,989,301",
+    "+2,504,710",
+    "9,399,938"
+   ],
+   "missing": [],
+   "note": "area effect, yield effect, harvest 2024 rebuilt as area x yield"
+  },
+  {
+   "analysis": 3,
+   "title": "Wheat area: expanding or standing still",
+   "ok": true,
+   "expect": [
+    "1,386,892",
+    "581,409"
+   ],
+   "missing": [],
+   "note": "QCL item 15 Area harvested, 2024 and 1961"
+  },
+  {
+   "analysis": 4,
+   "title": "Wheat yield: Egypt against its peers",
+   "ok": true,
+   "expect": [
+    "6,778",
+    "1 / 10"
+   ],
+   "missing": [],
+   "note": "yield 2024 and rank among ten latest values"
+  },
+  {
+   "analysis": 5,
+   "title": "Egypt's cereal mix",
+   "ok": true,
+   "expect": [
+    "39.2%",
+    "30.0%",
+    "26.8%"
+   ],
+   "missing": [],
+   "note": "wheat, maize, rice shares of the cereals aggregate in 2024"
+  },
+  {
+   "analysis": 7,
+   "title": "The yield gap between wheat and all cereals",
+   "ok": true,
+   "expect": [
+    "6,778",
+    "7,360",
+    "−7.9"
+   ],
+   "missing": [],
+   "note": "wheat yield, cereal yield, gap %"
+  },
+  {
+   "analysis": 9,
+   "title": "Milk per person per year",
+   "ok": true,
+   "expect": [
+    "51.8",
+    "52.9"
+   ],
+   "missing": [],
+   "note": "milk tonnes / population thousands, 2000 and 2024"
+  },
+  {
+   "analysis": 21,
+   "title": "Egypt's agricultural land",
+   "ok": true,
+   "expect": [
+    "2,568",
+    "4,229",
+    "+64.7"
+   ],
+   "missing": [],
+   "note": "RL item 6610, 1961 and 2024, and % change"
+  },
+  {
+   "analysis": 22,
+   "title": "Cropland per person",
+   "ok": true,
+   "expect": [
+    "93",
+    "36"
+   ],
+   "missing": [],
+   "note": "cropland (1000 ha) / population (1000), 1961 and 2024"
+  },
+  {
+   "analysis": 23,
+   "title": "The share of cropland equipped for irrigation",
+   "ok": true,
+   "expect": [
+    "94.9%"
+   ],
+   "missing": [],
+   "note": "irrigated-equipped land / cropland, 2024"
+  },
+  {
+   "analysis": 26,
+   "title": "Nitrogen fertilizer per hectare",
+   "ok": true,
+   "expect": [
+    "74.7",
+    "375.2"
+   ],
+   "missing": [],
+   "note": "RFN item 3102 use per cropland area, 1961 and 2024"
+  },
+  {
+   "analysis": 27,
+   "title": "The fertilizer mix",
+   "ok": true,
+   "expect": [
+    "81.1%",
+    "1,957,123"
+   ],
+   "missing": [],
+   "note": "nitrogen share and total N+P+K, 2024"
+  },
+  {
+   "analysis": 29,
+   "title": "Pesticides per hectare",
+   "ok": true,
+   "expect": [
+    "4.99",
+    "3.22"
+   ],
+   "missing": [],
+   "note": "RP item 1357, 1990 and 2024"
+  },
+  {
+   "analysis": 38,
+   "title": "Food energy per person",
+   "ok": true,
+   "expect": [
+    "3,296",
+    "3,194",
+    "-3.1%"
+   ],
+   "missing": [],
+   "note": "FBS grand total kcal/cap/day, 2010 and 2024"
+  },
+  {
+   "analysis": 39,
+   "title": "Wheat's share of the Egyptian calorie",
+   "ok": true,
+   "expect": [
+    "33.0%"
+   ],
+   "missing": [],
+   "note": "wheat kcal / total kcal, 2024"
+  },
+  {
+   "analysis": 40,
+   "title": "Protein available per person",
+   "ok": true,
+   "expect": [
+    "94.0",
+    "92.2"
+   ],
+   "missing": [],
+   "note": "FBS protein g/cap/day, 2010 and 2024"
+  },
+  {
+   "analysis": 41,
+   "title": "Protein's share of the calories",
+   "ok": true,
+   "expect": [
+    "11.5%"
+   ],
+   "missing": [],
+   "note": "protein x 4 / kcal, 2024"
+  },
+  {
+   "analysis": 43,
+   "title": "Stunting among children",
+   "ok": true,
+   "expect": [
+    "25.9%",
+    "12.9%"
+   ],
+   "missing": [],
+   "note": "FS item 21025, 2000 and 2024"
+  },
+  {
+   "analysis": 54,
+   "title": "Undernourishment: the share and the count",
+   "ok": true,
+   "expect": [
+    "8.4%",
+    "9.8"
+   ],
+   "missing": [],
+   "note": "FS 210041 share and 210011 million people, window ending 2025"
+  },
+  {
+   "analysis": 55,
+   "title": "Severe food insecurity",
+   "ok": true,
+   "expect": [
+    "11.7%",
+    "29.9%"
+   ],
+   "missing": [],
+   "note": "FS severe and moderate-or-severe, window ending 2025"
+  },
+  {
+   "analysis": 56,
+   "title": "Egypt's dependence on imported wheat",
+   "ok": true,
+   "expect": [
+    "72.3%",
+    "13,430",
+    "18,571"
+   ],
+   "missing": [],
+   "note": "wheat imports / domestic supply, 2024"
+  },
+  {
+   "analysis": 59,
+   "title": "Wheat self-sufficiency",
+   "ok": true,
+   "expect": [
+    "50.6%"
+   ],
+   "missing": [],
+   "note": "production (t)/1000 over supply (1000 t), 2024"
+  },
+  {
+   "analysis": 60,
+   "title": "The gap between what is grown and what is used",
+   "ok": true,
+   "expect": [
+    "9,171"
+   ],
+   "missing": [],
+   "note": "supply minus production, 2024"
+  },
+  {
+   "analysis": 62,
+   "title": "The biggest jump in wheat imports",
+   "ok": true,
+   "expect": [
+    "8,377",
+    "13,430"
+   ],
+   "missing": [],
+   "note": "largest year-on-year change in the raw series"
+  },
+  {
+   "analysis": 71,
+   "title": "Agricultural production value at constant prices",
+   "ok": true,
+   "expect": [
+    "6.4",
+    "41.4",
+    "3.00%"
+   ],
+   "missing": [],
+   "note": "QV item 2051 constant value, billions, and CAGR"
+  },
+  {
+   "analysis": 73,
+   "title": "The wheat producer price",
+   "ok": true,
+   "expect": [
+    "327"
+   ],
+   "missing": [],
+   "note": "PP item 15 annual producer price, latest year 2023"
+  },
+  {
+   "analysis": 75,
+   "title": "Egypt's agricultural emissions",
+   "ok": true,
+   "expect": [
+    "10.2",
+    "26.0"
+   ],
+   "missing": [],
+   "note": "GT item 1711 FAO TIER 1, million t CO2eq, 1961 and 2024"
+  },
+  {
+   "analysis": 77,
+   "title": "Agriculture's share of agrifood emissions",
+   "ok": true,
+   "expect": [
+    "25.9%"
+   ],
+   "missing": [],
+   "note": "agriculture / agrifood emissions, 2024"
+  },
+  {
+   "analysis": 81,
+   "title": "Agricultural value per person",
+   "ok": true,
+   "expect": [
+    "355"
+   ],
+   "missing": [],
+   "note": "constant value / population, 2024"
+  },
+  {
+   "analysis": 11,
+   "title": "The food production index against the per-person index",
+   "ok": true,
+   "expect": [
+    "120.3",
+    "102.8",
+    "17.5"
+   ],
+   "missing": [],
+   "note": "QI item 2054 both indices, 2024, and the gap"
+  },
+  {
+   "analysis": 12,
+   "title": "Egypt's share of the ten countries' cereals",
+   "ok": true,
+   "expect": [
+    "25.2%"
+   ],
+   "missing": [],
+   "note": "Egypt 2024 / sum of the ten countries' latest values"
+  },
+  {
+   "analysis": 16,
+   "title": "Wheat yield: the last two decades lost the pace",
+   "ok": true,
+   "expect": [
+    "3,297",
+    "6,358",
+    "6,778",
+    "3.34%",
+    "0.28%"
+   ],
+   "missing": [],
+   "note": "yield 1981, 2001, 2024 and the two compound rates"
+  },
+  {
+   "analysis": 17,
+   "title": "Cereals per person: the peak was 2008",
+   "ok": true,
+   "expect": [
+    "2008",
+    "276.5",
+    "206.0",
+    "−25.5"
+   ],
+   "missing": [],
+   "note": "peak year, peak value, 2024 value, change from peak"
+  },
+  {
+   "analysis": 18,
+   "title": "Meat against cereals: which grew faster",
+   "ok": true,
+   "expect": [
+    "3.94%",
+    "2.52%",
+    "2.39"
+   ],
+   "missing": [],
+   "note": "meat CAGR, cereals CAGR, ratio change"
+  },
+  {
+   "analysis": 19,
+   "title": "Wheat yield: did the ten countries converge or drift apart",
+   "ok": true,
+   "expect": [
+    "73.7%",
+    "61.3%",
+    "8.83"
+   ],
+   "missing": [],
+   "note": "CV of wheat yield across the ten, 1990 and 2024, and the 2024 top/bottom ratio"
+  },
+  {
+   "analysis": 20,
+   "title": "Egypt's share of the ten countries' wheat",
+   "ok": true,
+   "expect": [
+    "12.4%",
+    "23.4%"
+   ],
+   "missing": [],
+   "note": "Egypt wheat / ten-country total, 1961 and 2024"
+  },
+  {
+   "analysis": 33,
+   "title": "Nitrogen per tonne of grain: up 73%",
+   "ok": true,
+   "expect": [
+    "38.3",
+    "66.1",
+    "72.6%"
+   ],
+   "missing": [],
+   "note": "kg N per tonne of cereals, 1961 and 2024, and the change"
+  },
+  {
+   "analysis": 34,
+   "title": "Potash: from 2,000 tonnes to 140,000",
+   "ok": true,
+   "expect": [
+    "2,000",
+    "140,200",
+    "0.8%",
+    "7.2%"
+   ],
+   "missing": [],
+   "note": "potash 1961 and 2024, and its share of N+P+K in both years"
+  },
+  {
+   "analysis": 35,
+   "title": "Cropland per person: all ten countries lost",
+   "ok": true,
+   "expect": [
+    "45.0",
+    "36.3",
+    "-52.2%"
+   ],
+   "missing": [],
+   "note": "Egypt cropland per 1000 people 2000 and 2024, and the biggest loss"
+  },
+  {
+   "analysis": 36,
+   "title": "Irrigation and yield: a strong link across the ten",
+   "ok": true,
+   "expect": [
+    "0.85",
+    "10"
+   ],
+   "missing": [],
+   "note": "Pearson r between irrigated share and cereal yield, 2024"
+  },
+  {
+   "analysis": 37,
+   "title": "Pesticides: a sharp fall in 1995, then a return",
+   "ok": true,
+   "expect": [
+    "4.99",
+    "1.34",
+    "3.22",
+    "1995"
+   ],
+   "missing": [],
+   "note": "1990, trough, 2024 and the trough year"
+  },
+  {
+   "analysis": 49,
+   "title": "Calories per person: five countries up, four down",
+   "ok": true,
+   "expect": [
+    "−101.9",
+    "+426.8",
+    "−335.4",
+    "5",
+    "4"
+   ],
+   "missing": [],
+   "note": "Egypt change, largest gain, largest fall, and the counts up/down"
+  },
+  {
+   "analysis": 50,
+   "title": "Wheat's share of each country's calories",
+   "ok": true,
+   "expect": [
+    "33.0%",
+    "44.1%",
+    "13.5%"
+   ],
+   "missing": [],
+   "note": "Egypt, highest and lowest wheat share of calories, 2024"
+  },
+  {
+   "analysis": 51,
+   "title": "Protein density: how many grams of protein per 1,000 calories",
+   "ok": true,
+   "expect": [
+    "30.6",
+    "27.8",
+    "28.9"
+   ],
+   "missing": [],
+   "note": "highest, lowest and Egyptian protein per 1000 kcal, 2024"
+  },
+  {
+   "analysis": 52,
+   "title": "Egypt: undernourishment rising while stunting falls",
+   "ok": true,
+   "expect": [
+    "8.4%",
+    "12.9%",
+    "+75.0"
+   ],
+   "missing": [],
+   "note": "undernourishment 2025 window, stunting 2024, relative change in undernourishment"
+  },
+  {
+   "analysis": 53,
+   "title": "Food insecurity: severe rising, moderate flat",
+   "ok": true,
+   "expect": [
+    "19.4",
+    "18.2",
+    "−1.2"
+   ],
+   "missing": [],
+   "note": "the gap in 2016 and 2025, and how much it moved"
+  },
+  {
+   "analysis": 66,
+   "title": "Wheat is more imported than all cereals in most countries",
+   "ok": true,
+   "expect": [
+    "72.3%",
+    "54.8%",
+    "+17.5"
+   ],
+   "missing": [],
+   "note": "Egypt wheat dependence, cereals dependence, and the gap"
+  },
+  {
+   "analysis": 67,
+   "title": "The wheat bill: an estimate from quantity and price",
+   "ok": true,
+   "expect": [
+    "3.49",
+    "2.74",
+    "−21.7%"
+   ],
+   "missing": [],
+   "note": "imports x producer price, 2010 and 2023, and the change"
+  },
+  {
+   "analysis": 68,
+   "title": "Import volatility: who imports steadily",
+   "ok": true,
+   "expect": [
+    "602.1%",
+    "416.3%"
+   ],
+   "missing": [],
+   "note": "coefficient of variation of yearly import changes, Egypt and Morocco"
+  },
+  {
+   "analysis": 69,
+   "title": "Egypt alone takes a fifth of the group's wheat imports",
+   "ok": true,
+   "expect": [
+    "20.4%",
+    "65,828"
+   ],
+   "missing": [],
+   "note": "Egypt share of the ten-country import total and the total itself"
+  },
+  {
+   "analysis": 70,
+   "title": "Where did the extra wheat go between 2010 and 2024",
+   "ok": true,
+   "expect": [
+    "+2,223",
+    "+2,605",
+    "+529",
+    "+4,299"
+   ],
+   "missing": [],
+   "note": "production change, import change, supply change, residual"
+  },
+  {
+   "analysis": 82,
+   "title": "Revenue per hectare: price times yield",
+   "ok": true,
+   "expect": [
+    "1,266",
+    "2,213",
+    "+74.8"
+   ],
+   "missing": [],
+   "note": "price x yield, 2000 and 2023, and the change"
+  },
+  {
+   "analysis": 83,
+   "title": "How many dollars of output per kilogram of carbon",
+   "ok": true,
+   "expect": [
+    "0.741",
+    "1.590",
+    "+114.5"
+   ],
+   "missing": [],
+   "note": "constant value per kg CO2eq, 1990 and 2024, and the change"
+  },
+  {
+   "analysis": 84,
+   "title": "The farm-gate wheat price: one crop, very different prices",
+   "ok": true,
+   "expect": [
+    "280",
+    "659",
+    "2.36",
+    "327"
+   ],
+   "missing": [],
+   "note": "lowest, highest, the ratio, and Egypt's price"
+  },
+  {
+   "analysis": 85,
+   "title": "Beyond the farm gate: the part that outgrew farming",
+   "ok": true,
+   "expect": [
+    "2.19",
+    "3.86",
+    "+198.3"
+   ],
+   "missing": [],
+   "note": "system/farm ratio 1990 and 2024, and off-farm growth"
+  },
+  {
+   "analysis": 86,
+   "title": "Agrifood emissions per person: Egypt at the bottom of the group",
+   "ok": true,
+   "expect": [
+    "0.86",
+    "4.24",
+    "0.86"
+   ],
+   "missing": [],
+   "note": "tonnes per person, Egypt, highest and lowest, 2024"
+  },
+  {
+   "analysis": 96,
+   "title": "Data completeness: who has all 39 indicators in 2024",
+   "ok": true,
+   "expect": [
+    "38",
+    "39",
+    "34",
+    "1"
+   ],
+   "missing": [],
+   "note": "Egypt's count, the highest and lowest counts, and how many countries have all 39"
+  },
+  {
+   "analysis": 97,
+   "title": "Internal check: does production equal area times yield",
+   "ok": true,
+   "expect": [
+    "0.02%",
+    "589"
+   ],
+   "missing": [],
+   "note": "largest deviation between rebuilt and published cereals production, and the number of cases"
+  },
+  {
+   "analysis": 98,
+   "title": "Saudi rice: 21 missing years",
+   "ok": true,
+   "expect": [
+    "21",
+    "21",
+    "1997",
+    "2017"
+   ],
+   "missing": [],
+   "note": "missing years, longest unbroken gap, and the gap's first and last year"
+  },
+  {
+   "analysis": 99,
+   "title": "The index against the level: two items measuring two things",
+   "ok": true,
+   "expect": [
+    "3.24%",
+    "2.52%"
+   ],
+   "missing": [],
+   "note": "food production index CAGR and cereals CAGR, 1961 to 2024"
+  },
+  {
+   "analysis": 100,
+   "title": "Which indicator splits the ten countries the most",
+   "ok": true,
+   "expect": [
+    "207.2%",
+    "7"
+   ],
+   "missing": [],
+   "note": "coefficient of variation of rice production across the countries that report it in 2024"
+  },
+  {
+   "analysis": 101,
+   "title": "Simulation: what wheat yield reaches self-sufficiency by 2035",
+   "ok": true,
+   "expect": [
+    "50.6%",
+    "6.39%",
+    "13,390"
+   ],
+   "missing": [],
+   "note": "measured self-sufficiency, required rate, and the yield it implies"
+  },
+  {
+   "analysis": 104,
+   "title": "Simulation: farm emissions and a 30% cut by 2040",
+   "ok": true,
+   "expect": [
+    "-2.20%",
+    "18.23"
+   ],
+   "missing": [],
+   "note": "required annual rate and the target level"
+  },
+  {
+   "analysis": 105,
+   "title": "Simulation: nitrogen per hectare and a return to the 1990 level",
+   "ok": true,
+   "expect": [
+    "-2.58%",
+    "375.2"
+   ],
+   "missing": [],
+   "note": "required annual rate and the 2024 starting level"
+  }
+ ]
+}
